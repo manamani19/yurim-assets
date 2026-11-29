@@ -29404,6 +29404,86 @@
 "path": "assets/themes/yurim/top_fx.webp",
 "bytes": 182732,
 "sha256": "3b04c0a7c5f68391d0a26520743fc3ec9f7706389d40b7cac17a5acd4b84480e"
+},
+{
+"path": "assets/partner/village/fx_zz.webp",
+"bytes": 22370,
+"sha256": "bc7913888805edefa1344e650f01cea1cafdb40f15095ffa593a3a3635d2bee0"
+},
+{
+"path": "assets/partner/village/fx_bub.webp",
+"bytes": 16130,
+"sha256": "122e30d2232d6f5c79975ff174dbd8fb521853c54c59586c3b8939e08607b661"
+},
+{
+"path": "assets/partner/village/fx_flag.webp",
+"bytes": 21192,
+"sha256": "a09689c7d2582cbe987674b940a9327e3acb50ad118fd181ba2662f4b90574b3"
+},
+{
+"path": "assets/partner/village/fx_sign.webp",
+"bytes": 24274,
+"sha256": "1fc7c0c6f69ce95ce248fbae36629b18d227c81c561b32cd6d7121169660f024"
+},
+{
+"path": "assets/partner/village/fx_rain.webp",
+"bytes": 58378,
+"sha256": "6b511be06edb0ac76239cc0624848ad23e08bb5f294bf1bd24c8971021032766"
+},
+{
+"path": "assets/partner/village/fx_smoke.webp",
+"bytes": 8768,
+"sha256": "4a37911ba02da932dfbcfeaa00aaec8c8361e5895bf190f0800f85818849009d"
+},
+{
+"path": "assets/partner/village/fx_glow.webp",
+"bytes": 22136,
+"sha256": "e9e0e3965f42d2eedfa9ff686affa24ce02661bf94524ccba1533544ea3c92c5"
+},
+{
+"path": "assets/partner/village/fx_ffly.webp",
+"bytes": 14756,
+"sha256": "1e517e8917c343d7686c8c748faf498c57265dee0f22a4e44ad80a27e1493856"
+},
+{
+"path": "assets/partner/village/fx_star.webp",
+"bytes": 13460,
+"sha256": "23fea58a587f585b5e27e7fa1667748e6276557802c4ee98bc6101324735bf0b"
+},
+{
+"path": "assets/partner/village/fx_rainbow.webp",
+"bytes": 15714,
+"sha256": "0b4720353231b37fb5ab40fcea8b5cba8e5376ba9d096625d4123bd77a5a8772"
+},
+{
+"path": "assets/partner/village/fx_wave.webp",
+"bytes": 33120,
+"sha256": "8ff23276754103478963be939d23b23a4b26cdcb08c374feafd242c4302970d5"
+},
+{
+"path": "assets/partner/village/fx_dust.webp",
+"bytes": 26282,
+"sha256": "ecdad281acd9824c0fa38e308cf315207e04be65df422a8bcbdaa3b32a9b5ab7"
+},
+{
+"path": "assets/partner/village/fx_thrust.webp",
+"bytes": 29316,
+"sha256": "09638f969e70b9235fc72b9e923a9292cd1d56afca3f42e36f259627b54dd571"
+},
+{
+"path": "assets/partner/village/fx_meteor.webp",
+"bytes": 52482,
+"sha256": "20d3436e9ef2f848bda79c413ac9d9b177de868af73eb787f9d8ab73e38b7c44"
+},
+{
+"path": "assets/partner/village/fx_spot.webp",
+"bytes": 29068,
+"sha256": "d896fdee02acfe8c1fcc470f725227b3f665c7d3c1f8623f92bf9f495519e404"
+},
+{
+"path": "assets/partner/village/fx_home.webp",
+"bytes": 8742,
+"sha256": "84e6df3cf25e095665e43f4afc7847cef92e9bab60a081ad89b29f86d2c9c819"
 }
 ]
 }
