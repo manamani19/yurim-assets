@@ -29484,6 +29484,36 @@
 "path": "assets/partner/village/fx_home.webp",
 "bytes": 8742,
 "sha256": "84e6df3cf25e095665e43f4afc7847cef92e9bab60a081ad89b29f86d2c9c819"
+},
+{
+"path": "assets/partner/village/fx_petal.webp",
+"bytes": 11640,
+"sha256": "d5187a743025db306bebb8922d297f288f7f9b9be1bb33b4eca903c5367ef7cb"
+},
+{
+"path": "assets/partner/village/fx_leaf.webp",
+"bytes": 14084,
+"sha256": "fea2f0a1683faee11cad49f60e34757a2eabe99b193ebead3f2102c82287ee3a"
+},
+{
+"path": "assets/partner/village/fx_snow.webp",
+"bytes": 20972,
+"sha256": "9feabf4723a85442f1014f118bfbda781138f7f51ed191b9368f74d7b42eff13"
+},
+{
+"path": "assets/partner/village/fx_firework.webp",
+"bytes": 35736,
+"sha256": "d478903d6140c90ff3f08f92fd42aba717f6f95b20954187a2e97fde8636c5b5"
+},
+{
+"path": "assets/partner/village/fx_twinkle.webp",
+"bytes": 9124,
+"sha256": "2ca012c46cdbd40a9c20f1d9be4acc71962b732546e9b1b37010d260bcfbb3bf"
+},
+{
+"path": "assets/partner/village/fx_newsp.webp",
+"bytes": 45596,
+"sha256": "4a3db65054f1ed0f3a2cdeb1dcb1bdf9cdbee9429ce284da59e8f7e33c145b3f"
 }
 ]
 }
