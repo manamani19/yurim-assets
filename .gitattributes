@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve exact source bytes for verified release JSON.
+assets/exp171/s/*.json -text
+assets/partner/motion/moonbear5/m.json -text
