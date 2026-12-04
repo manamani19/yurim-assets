@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.32,
+      "y": 0.89
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.87,
+      "y": 0.53
+    },
+    "lookTarget": "돌 옆에는 한 번, 굽은 물길에는 여러 번 물결이 번져.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.68,
+    "y": 0.89
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "돌 옆에는 한 번, 굽은 물길에는 여러 번 물결이 번져."
+  },
+  "waterRhythm": [
+    {
+      "x": 0.45,
+      "y": 0.475,
+      "beats": 1
+    },
+    {
+      "x": 0.891,
+      "y": 0.444,
+      "beats": 3
+    }
+  ]
+}

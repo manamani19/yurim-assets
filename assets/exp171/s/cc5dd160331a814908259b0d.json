@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.34,
+      "y": 0.84
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.62,
+      "y": 0.37
+    },
+    "lookTarget": "책장 선반처럼 수평으로 돌출한 여러 지층 단면.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.76,
+    "y": 0.83
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "책장 선반처럼 수평으로 돌출한 여러 지층 단면."
+  },
+  "guardian": {
+    "name": "거울귀 사막여우",
+    "picture": "exp171/l/67950726632a97579d7df742.webp",
+    "pictureSha256": "67950726632a97579d7df742732d1704a44d99fae70dd38011d16e91af43f22e"
+  }
+}

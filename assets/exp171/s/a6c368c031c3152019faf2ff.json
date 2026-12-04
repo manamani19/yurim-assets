@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.32,
+      "y": 0.89
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.14,
+      "y": 0.46
+    },
+    "lookTarget": "왼쪽 널빤지 길 끝에 갈대 관이 보여. 오른쪽 둑 너머로는 물빛이 비쳐.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.68,
+    "y": 0.89
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "왼쪽 널빤지 길 끝에 갈대 관이 보여. 오른쪽 둑 너머로는 물빛이 비쳐."
+  }
+}

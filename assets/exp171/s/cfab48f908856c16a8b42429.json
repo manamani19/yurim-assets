@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.35,
+      "y": 0.87
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.16,
+      "y": 0.19
+    },
+    "lookTarget": "왼쪽 높은 벽의 황토·흰 광물 수평 물때 쪽을 살펴봐.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.76,
+    "y": 0.81
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "왼쪽 높은 벽의 황토·흰 광물 수평 물때 쪽을 살펴봐."
+  }
+}

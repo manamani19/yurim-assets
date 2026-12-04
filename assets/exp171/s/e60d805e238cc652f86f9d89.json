@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.24,
+      "y": 0.89
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.5,
+      "y": 0.1
+    },
+    "lookTarget": "둥근 창과 비슷한 모양의 그림자가 바닥에 있어.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.82,
+    "y": 0.9
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "둥근 창과 비슷한 모양의 그림자가 바닥에 있어."
+  },
+  "guardian": {
+    "name": "등불깃 딱따구리",
+    "picture": "exp171/l/3f1e874ed81e4cffd6ca6ba4.webp",
+    "pictureSha256": "3f1e874ed81e4cffd6ca6ba4f293eaa53c645410bb00529dbd092c3334c772e6"
+  }
+}

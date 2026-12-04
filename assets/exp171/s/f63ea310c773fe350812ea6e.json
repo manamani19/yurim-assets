@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.46,
+      "y": 0.86
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.09,
+      "y": 0.49
+    },
+    "lookTarget": "낮은 받침의 기울어진 렌즈를 봐",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.74,
+    "y": 0.8
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "낮은 받침의 기울어진 렌즈를 봐"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.52,
+      "y": 0.89
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "y0": 0.06,
+      "x1": 0.96,
+      "y1": 0.94
+    },
+    "lookAt": {
+      "x": 0.12,
+      "y": 0.7
+    },
+    "lookTarget": "잎을 본뜬 이끼 자국",
+    "composition": "앞쪽 판석, 바위에 찍힌 무늬와 널린 잎종이.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.82,
+    "y": 0.89
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": null
+}

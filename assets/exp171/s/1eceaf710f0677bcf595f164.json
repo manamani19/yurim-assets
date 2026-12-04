@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.52,
+      "y": 0.87
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.16,
+      "y": 0.43
+    },
+    "lookTarget": "왼쪽 수차와 아래 수로",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.81,
+    "y": 0.76
+  },
+  "layers": [],
+  "observation": {
+    "prompt": "거울귀가 비춘 바위 따라보기",
+    "reply": "사막여우가 고개를 갸웃했어. 귀에 고인 빛이 물레 옆 바위까지 미끄러져 갔어.",
+    "name": "거울귀 사막여우",
+    "picture": "exp171/l/67950726632a97579d7df742.webp",
+    "pictureSha256": "67950726632a97579d7df742732d1704a44d99fae70dd38011d16e91af43f22e"
+  },
+  "visualHint": {
+    "text": "왼쪽 수차와 아래 수로"
+  }
+}

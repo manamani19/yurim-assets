@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.51,
+      "y": 0.87
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.16,
+      "y": 0.09
+    },
+    "lookTarget": "왼쪽 위 난간의 높은 깃대",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.81,
+    "y": 0.78
+  },
+  "layers": [],
+  "observation": {
+    "prompt": "바람실 끝을 함께 바라보기",
+    "reply": "황조롱이가 날개를 접었어. 한 가닥 바람실이 바위 난간 너머로 길게 휘어져.",
+    "name": "바람실 황조롱이",
+    "picture": "exp171/l/398aa8b0fb22b8c7d5f75e99.webp",
+    "pictureSha256": "398aa8b0fb22b8c7d5f75e992d7fcd6c35dcd0e647b279349e2a1ee537f0f9b0"
+  },
+  "visualHint": {
+    "text": "왼쪽 위 난간의 높은 깃대"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.28,
+      "y": 0.84
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.72,
+      "y": 0.39
+    },
+    "lookTarget": "바닥 석재 해시계의 세운 바늘과 바깥쪽 끝 칸",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.67,
+    "y": 0.82
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "바닥 석재 해시계의 세운 바늘과 바깥쪽 끝 칸"
+  },
+  "guardian": {
+    "name": "거울귀 사막여우",
+    "picture": "exp171/l/67950726632a97579d7df742.webp",
+    "pictureSha256": "67950726632a97579d7df742732d1704a44d99fae70dd38011d16e91af43f22e"
+  }
+}

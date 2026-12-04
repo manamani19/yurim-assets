@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.54,
+      "y": 0.84
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.15,
+      "y": 0.35
+    },
+    "lookTarget": "바다를 향한 망원경 앞으로 가",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.83,
+    "y": 0.78
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "바다를 향한 망원경 앞으로 가"
+  }
+}

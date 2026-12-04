@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.34,
+      "y": 0.8
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "y0": 0.06,
+      "x1": 0.96,
+      "y1": 0.94
+    },
+    "lookAt": {
+      "x": 0.64,
+      "y": 0.48
+    },
+    "lookTarget": "서로 다른 높이의 편지와 탁본",
+    "composition": "앞쪽 흙길, 잎편지를 문 줄기와 이끼에 찍힌 무늬.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.74,
+    "y": 0.83
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": null
+}

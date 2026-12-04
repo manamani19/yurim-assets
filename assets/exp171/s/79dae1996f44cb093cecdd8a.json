@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.39,
+      "y": 0.87
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.13,
+      "y": 0.17
+    },
+    "lookTarget": "해시계의 첫 칸을 살핀다",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.68,
+    "y": 0.79
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "해시계의 첫 칸을 살핀다"
+  }
+}

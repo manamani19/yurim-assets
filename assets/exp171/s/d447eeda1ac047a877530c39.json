@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.37,
+      "y": 0.8
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "y0": 0.06,
+      "x1": 0.96,
+      "y1": 0.94
+    },
+    "lookAt": {
+      "x": 0.73,
+      "y": 0.57
+    },
+    "lookTarget": "떨리는 잎과 물가의 젖은 돌",
+    "composition": "넓은 흙턱과 큰 느티나무. 왼쪽 잎과 오른쪽 물가가 모두 보인다.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "shadowTone": "#685038",
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.72,
+    "y": 0.82
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": null
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.7,
+      "y": 0.88
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.39,
+      "y": 0.46
+    },
+    "lookTarget": "빈 고치를 밧줄로 묶어 뒀어.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.26,
+    "y": 0.88
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "빈 고치를 밧줄로 묶어 뒀어."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.3,
+      "y": 0.87
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.6,
+      "y": 0.28
+    },
+    "lookTarget": "둥근 유리창에서 꽃잎 모양 햇빛이 내려와.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.7,
+    "y": 0.86
+  },
+  "layers": [],
+  "observation": {
+    "prompt": "꽃 그림자 옆에 앉기",
+    "reply": "가만히 앉았더니 산토끼가 내 곁에 앞발을 포갰어. 어깨에 핀 꽃이 유리창에도 어른거려.",
+    "name": "달꽃날개 산토끼",
+    "picture": "exp171/l/adc5f380a02b970d3644a982.webp",
+    "pictureSha256": "adc5f380a02b970d3644a98217505e5db955eb33eb0d8a27782819360272b719"
+  },
+  "visualHint": {
+    "text": "둥근 유리창에서 꽃잎 모양 햇빛이 내려와."
+  }
+}

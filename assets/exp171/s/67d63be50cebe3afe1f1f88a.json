@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.65,
+      "y": 0.8
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "y0": 0.06,
+      "x1": 0.96,
+      "y1": 0.94
+    },
+    "lookAt": {
+      "x": 0.12,
+      "y": 0.24
+    },
+    "lookTarget": "분류대와 덧문의 서로 다른 높이",
+    "composition": "오른쪽 넓은 땅. 왼쪽 분류대와 위쪽 오래된 덧문.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.3,
+    "y": 0.87
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": null
+}

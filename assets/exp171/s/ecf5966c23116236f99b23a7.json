@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.47,
+      "y": 0.81
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "y0": 0.06,
+      "x1": 0.96,
+      "y1": 0.94
+    },
+    "lookAt": {
+      "x": 0.7,
+      "y": 0.44
+    },
+    "lookTarget": "은빛 낮은 문과 깃털",
+    "composition": "넓은 마룻바닥, 낮은 틈과 바람에 들리는 둥지 깃털.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.82,
+    "y": 0.85
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": null
+}

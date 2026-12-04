@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.48,
+      "y": 0.87
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.14,
+      "y": 0.4
+    },
+    "lookTarget": "왼쪽 바깥 절벽의 의자 위 영사기",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.81,
+    "y": 0.8
+  },
+  "layers": [],
+  "observation": {
+    "prompt": "그림자 옆에 내 귀 포개기",
+    "reply": "삵이 꼬리를 들자 벽의 그림자도 쫑긋 움직였어. 나도 옆에서 그림자를 만들었어.",
+    "name": "달그늘 스라소니",
+    "picture": "exp171/l/9b232c74360450efede535b2.webp",
+    "pictureSha256": "9b232c74360450efede535b202e7a2030a6fd7087cc6b5a97dea352d61134a54"
+  },
+  "visualHint": {
+    "text": "왼쪽 바깥 절벽의 의자 위 영사기"
+  }
+}

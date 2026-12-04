@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.3,
+      "y": 0.85
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.5,
+      "y": 0.27
+    },
+    "lookTarget": "물가 돌에 가로 눈금들이 새겨져 있어.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.75,
+    "y": 0.84
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "물가 돌에 가로 눈금들이 새겨져 있어."
+  },
+  "guardian": {
+    "name": "물별 점박이가오리",
+    "picture": "exp171/l/49ee4019ad5a083ba706448c.webp",
+    "pictureSha256": "49ee4019ad5a083ba706448cc0d6f45e92d98e8d2bcdb00b7c1fbedd8f2a9b4d"
+  }
+}

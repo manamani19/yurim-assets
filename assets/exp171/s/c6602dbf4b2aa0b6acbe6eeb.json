@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.37,
+      "y": 0.87
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.23,
+      "y": 0.42
+    },
+    "lookTarget": "위로 이어진 계단과 창고의 등잔을 봐. 둘 중 어디로 가 볼까?",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.72,
+    "y": 0.84
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "위로 이어진 계단과 창고의 등잔을 봐. 둘 중 어디로 가 볼까?"
+  }
+}

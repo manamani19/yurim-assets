@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.49,
+      "y": 0.84
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.2,
+      "y": 0.47
+    },
+    "lookTarget": "무대까지 마른 길이 이어져. 한쪽에는 굽은 모래턱이, 반대편에는 소라들이 보여.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.74,
+    "y": 0.79
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "무대까지 마른 길이 이어져. 한쪽에는 굽은 모래턱이, 반대편에는 소라들이 보여."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.36,
+      "y": 0.8
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "y0": 0.06,
+      "x1": 0.96,
+      "y1": 0.94
+    },
+    "lookAt": {
+      "x": 0.66,
+      "y": 0.44
+    },
+    "lookTarget": "모양이 다른 울림통 두 개",
+    "composition": "넓은 첫 계단. 둥근 울림통과 긴 울림통.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.71,
+    "y": 0.81
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": null
+}

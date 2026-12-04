@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.46,
+      "y": 0.85
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.42,
+      "y": 0.32
+    },
+    "lookTarget": "나무 가로대에 접혀 걸린 천.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.8,
+    "y": 0.81
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "나무 가로대에 접혀 걸린 천."
+  },
+  "guardian": {
+    "name": "물별 점박이가오리",
+    "picture": "exp171/l/49ee4019ad5a083ba706448c.webp",
+    "pictureSha256": "49ee4019ad5a083ba706448cc0d6f45e92d98e8d2bcdb00b7c1fbedd8f2a9b4d"
+  }
+}

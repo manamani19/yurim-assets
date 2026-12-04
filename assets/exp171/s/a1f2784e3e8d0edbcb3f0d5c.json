@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.3,
+      "y": 0.735
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "y0": 0.06,
+      "x1": 0.96,
+      "y1": 0.94
+    },
+    "lookAt": {
+      "x": 0.7,
+      "y": 0.42
+    },
+    "lookTarget": "나무 줄기에 붙는 등불깃 딱따구리",
+    "composition": "왼쪽 마른 뿌리, 오른쪽 나무껍질. 딱따구리 발의 접촉점은 가리지 않는다.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.62,
+    "y": 0.86
+  },
+  "layers": [
+    {
+      "part": "localAnimal",
+      "x": 0.5358072916666666,
+      "y": 0.1962890625,
+      "w": 0.14973958333333334,
+      "h": 0.265625,
+      "plane": "back",
+      "when": "always",
+      "image": "exp171/l/80f1d3899a038a0ae95ac930.webp",
+      "sha256": "80f1d3899a038a0ae95ac930de91f51c8e8ed92d847f075e75a4494505afa89b"
+    },
+    {
+      "part": "foreground",
+      "x": 0.6276041666666666,
+      "y": 0.3466796875,
+      "w": 0.020182291666666668,
+      "h": 0.1142578125,
+      "plane": "front",
+      "when": "always",
+      "image": "exp171/l/685506032ad0ed7e8cb9371c.webp",
+      "sha256": "685506032ad0ed7e8cb9371c11b861ca836d54ec2ee39b66559ccf0306437c90"
+    }
+  ],
+  "observation": {
+    "key": "woodpecker-knock",
+    "prompt": "딱따구리의 두드림에 답하기",
+    "reply": "짧게 두 번, 길게 한 번. 이 신호를 기억했어.",
+    "name": "등불깃 딱따구리",
+    "picture": "exp171/l/3f1e874ed81e4cffd6ca6ba4.webp",
+    "pictureSha256": "3f1e874ed81e4cffd6ca6ba4f293eaa53c645410bb00529dbd092c3334c772e6"
+  },
+  "visualHint": null
+}

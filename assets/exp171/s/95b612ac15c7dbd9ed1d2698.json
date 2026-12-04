@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.48,
+      "y": 0.86
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.17,
+      "y": 0.45
+    },
+    "lookTarget": "왼쪽 고정 작업대의 은색 테 유리등갓",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.7,
+    "y": 0.8
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "왼쪽 고정 작업대의 은색 테 유리등갓"
+  }
+}

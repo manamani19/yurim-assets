@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.5,
+      "y": 0.81
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.29,
+      "y": 0.43
+    },
+    "lookTarget": "왼쪽 서리 유리창과 아래 발판",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.81,
+    "y": 0.76
+  },
+  "layers": [],
+  "observation": {
+    "prompt": "흰올빼미가 보는 유리 들여다보기",
+    "reply": "흰올빼미가 날개를 접었어. 깃 끝의 서리가 유리에 비치니 잎맥처럼 보여.",
+    "name": "서리깃 흰올빼미",
+    "picture": "exp171/l/331458ee559f5f3d3c04c13f.webp",
+    "pictureSha256": "331458ee559f5f3d3c04c13f971ae6bf370a4fa447c4e0051c11960b2720b23f"
+  },
+  "visualHint": {
+    "text": "왼쪽 서리 유리창과 아래 발판"
+  }
+}

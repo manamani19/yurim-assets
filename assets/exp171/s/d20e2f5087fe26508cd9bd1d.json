@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.45,
+      "y": 0.85
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.16,
+      "y": 0.46
+    },
+    "lookTarget": "바위 밑에서 흐르는 샘으로 가",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.72,
+    "y": 0.82
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "바위 밑에서 흐르는 샘으로 가"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.32,
+      "y": 0.89
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.78,
+      "y": 0.4
+    },
+    "lookTarget": "나무 통로가 멀리 이어져. 한쪽에는 종이, 반대쪽에는 물결 무늬가 보여.",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.68,
+    "y": 0.89
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "나무 통로가 멀리 이어져. 한쪽에는 종이, 반대쪽에는 물결 무늬가 보여."
+  }
+}

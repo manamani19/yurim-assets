@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.33,
+      "y": 0.8
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "y0": 0.06,
+      "x1": 0.96,
+      "y1": 0.94
+    },
+    "lookAt": {
+      "x": 0.69,
+      "y": 0.48
+    },
+    "lookTarget": "달빛을 받아 여닫히는 우편함",
+    "composition": "반사가 엷은 마루에 여행자. 우편함 덮개는 독립 연출.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.64,
+    "y": 0.86
+  },
+  "layers": [
+    {
+      "part": "mailboxBody",
+      "x": 0.7272135416666666,
+      "y": 0.345703125,
+      "w": 0.18999999999999997,
+      "h": 0.19,
+      "plane": "back",
+      "when": "always",
+      "image": "exp171/l/f424dacd1b407973957def4d.webp",
+      "sha256": "f424dacd1b407973957def4d95bb59cda5f2b297b713f5c930832e316854dd6a"
+    },
+    {
+      "part": "mailboxFlap",
+      "x": 0.7630208333333334,
+      "y": 0.41845703125,
+      "w": 0.08619791666666667,
+      "h": 0.04130859375,
+      "plane": "back",
+      "when": "always",
+      "image": "exp171/l/ce3c9e4a45c002b667260934.webp",
+      "sha256": "ce3c9e4a45c002b667260934a6871bfd6cdfdd8cc3c8638b1b32467c8f163429"
+    },
+    {
+      "part": "mailboxLetter",
+      "x": 0.7630208333333334,
+      "y": 0.4228515625,
+      "w": 0.06380208333333333,
+      "h": 0.0517578125,
+      "plane": "back",
+      "when": "open",
+      "image": "exp171/l/8c448ac1880bb4c0525bab8e.webp",
+      "sha256": "8c448ac1880bb4c0525bab8e67f11aaee5d5bd0a21162f66167e9b52be69bebe"
+    }
+  ],
+  "observation": null,
+  "visualHint": null,
+  "guardian": {
+    "name": "등불깃 딱따구리",
+    "picture": "exp171/l/3f1e874ed81e4cffd6ca6ba4.webp",
+    "pictureSha256": "3f1e874ed81e4cffd6ca6ba4f293eaa53c645410bb00529dbd092c3334c772e6"
+  }
+}

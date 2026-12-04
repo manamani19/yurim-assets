@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.3,
+      "y": 0.69
+    },
+    "safeFrame": {
+      "x0": 0.03,
+      "y0": 0.025,
+      "x1": 0.9,
+      "y1": 0.9
+    },
+    "lookAt": {
+      "x": 0.88,
+      "y": 0.36
+    },
+    "lookTarget": "껍질의 작은 소리구멍",
+    "composition": "두터운 뿌리가 이어진 숲길. 편지 같은 잎사귀와 유리 같은 꽃빛.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "shadowTone": "#675238",
+    "headroom": 0.085
+  },
+  "chest": {
+    "x": 0.73,
+    "y": 0.8
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": null
+}

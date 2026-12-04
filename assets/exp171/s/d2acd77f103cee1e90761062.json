@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.72,
+      "y": 0.7
+    },
+    "safeFrame": {
+      "x0": 0.13,
+      "y0": 0.04,
+      "x1": 0.98,
+      "y1": 0.91
+    },
+    "lookAt": {
+      "x": 0.35,
+      "y": 0.39
+    },
+    "lookTarget": "건너편 실타래 같은 물거품",
+    "composition": "물에 닿는 발판은 넓고 평평한 징검돌. 앞가림은 돌 가장자리 물결.",
+    "mirrorAllowed": false,
+    "flightLift": 0.09,
+    "shadowTone": "#545647",
+    "headroom": 0
+  },
+  "chest": {
+    "x": 0.46,
+    "y": 0.59
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "x": 0.32,
+    "y": 0.38,
+    "text": "저기 물거품이 흰 실처럼 꼬여 있어. 물살이 돌 틈에서 돌아 나오나 봐."
+  }
+}

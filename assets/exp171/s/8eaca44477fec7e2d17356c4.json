@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.72,
+      "y": 0.89
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.4,
+      "y": 0.43
+    },
+    "lookTarget": "두 돌기둥 기부 쪽에서 같은 방향으로 길게 이어지는 그늘",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.3,
+    "y": 0.92
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "두 돌기둥 기부 쪽에서 같은 방향으로 길게 이어지는 그늘"
+  },
+  "guardian": {
+    "name": "거울귀 사막여우",
+    "picture": "exp171/l/67950726632a97579d7df742.webp",
+    "pictureSha256": "67950726632a97579d7df742732d1704a44d99fae70dd38011d16e91af43f22e"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.47,
+      "y": 0.82
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.15,
+      "y": 0.39
+    },
+    "lookTarget": "왼쪽 구름무늬 집게칸을 살펴봐",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.78,
+    "y": 0.78
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "왼쪽 구름무늬 집게칸을 살펴봐"
+  }
+}

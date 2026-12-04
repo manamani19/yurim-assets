@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.39,
+      "y": 0.88
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.19,
+      "y": 0.44
+    },
+    "lookTarget": "왼쪽 투명 유리 난간과 안쪽 수중 풍경",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.79,
+    "y": 0.86
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "왼쪽 투명 유리 난간과 안쪽 수중 풍경"
+  }
+}

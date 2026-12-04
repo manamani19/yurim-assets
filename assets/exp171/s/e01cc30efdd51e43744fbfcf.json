@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.4,
+      "y": 0.86
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.13,
+      "y": 0.53
+    },
+    "lookTarget": "왼쪽 부두의 계류 기둥",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.78,
+    "y": 0.86
+  },
+  "layers": [],
+  "observation": null,
+  "visualHint": {
+    "text": "왼쪽 부두의 계류 기둥"
+  },
+  "guardian": {
+    "name": "별방울 흰산양",
+    "picture": "exp171/l/8d2875e00e420d645afbdc79.webp",
+    "pictureSha256": "8d2875e00e420d645afbdc79c158eab5f5bed28f685f03e86de19d3dc1bd0a16"
+  }
+}

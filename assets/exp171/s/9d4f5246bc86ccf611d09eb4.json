@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "traveler": {
+    "anchor": {
+      "x": 0.49,
+      "y": 0.86
+    },
+    "safeFrame": {
+      "x0": 0.04,
+      "x1": 0.96,
+      "y0": 0.05,
+      "y1": 0.95
+    },
+    "lookAt": {
+      "x": 0.31,
+      "y": 0.61
+    },
+    "lookTarget": "왼편 마른 접근로와 무대 앞 모래뜰",
+    "headroom": 0,
+    "flightLift": 0.09,
+    "mirrorAllowed": false
+  },
+  "chest": {
+    "x": 0.69,
+    "y": 0.8
+  },
+  "layers": [],
+  "observation": {
+    "prompt": "수달이 건넨 밧줄 당기기",
+    "reply": "수달이 물 위에서 몸을 빙 돌렸어. 동그랗게 퍼지던 잔물결이 무대 앞에서 우리 발자국을 만났어.",
+    "name": "해무수염 수달",
+    "picture": "exp171/l/666d8ffa0ba3423962d28b84.webp",
+    "pictureSha256": "666d8ffa0ba3423962d28b842ea77fd02d925a4e70bc4d63bc21d36211d9ba57"
+  },
+  "visualHint": {
+    "text": "왼편 마른 접근로와 무대 앞 모래뜰"
+  }
+}
